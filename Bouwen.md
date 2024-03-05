@@ -118,7 +118,7 @@ Na het contact stukje is er een deel waarin je gerelateerde initiatieven kan vin
 
 Ik heb er voor gekozen een caroussel te maken waarbij je opzij kan slepen of swipen of scrollen, om zo nog meer initiatieven te kunnen zien.
 
-<img src="https://github.com/koeenm/server-side-rendering-server-side-website/assets/144009715/63581eab-92ee-4998-be5a-dd7c0eaedc67" width="800">
+<img src="https://github.com/koeenm/server-side-rendering-server-side-website/assets/144009715/63581eab-92ee-4998-be5a-dd7c0eaedc67">
 
 Dit is heel makkelijk te maken aangezien je alleen de overflow op de x-as hoeft te veranderen:
 
