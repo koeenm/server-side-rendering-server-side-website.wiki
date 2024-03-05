@@ -1,4 +1,4 @@
-## Testen [eerste versie](https://github.com/koeenm/server-side-rendering-server-side-website/wiki/Bouwen) 
+## Testen [eerste versie](https://github.com/koeenm/server-side-rendering-server-side-website/wiki/Bouwen#start-eerste-versie) 
 
 Ik heb deze eerste versie door Lighthouse in Chrome getest en ik kwam uit op een perfecte score:
 
