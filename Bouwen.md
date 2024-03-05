@@ -88,3 +88,46 @@ Dan komt dit er zo uit te zien:
 
 De breakpoint voor deze verandering zit op een minimale breedte van 770px.
 
+### Initatieven tonen
+
+Het volgende stukje van de wireflow is de 'datailpagina' van het initiatief. Hierop komt dus informatie te staan over het desbetreffende initiatief waar je op hebt geklikt. Dit kan je natuurlijk heel makkelijk met data uit een database erin zetten. Maar die heb ik op het moment nog niet dus heb ik expositie erin gezet die deze week te zien is bij de Hallen zelf.
+
+Op mobiel ziet dit er zo uit:
+
+<img src="https://github.com/koeenm/server-side-rendering-server-side-website/assets/144009715/94afde87-fed9-4ffd-a027-ceca815da8e4">
+
+Hier is nog niet heel veel informatie te zien, dus denk ik erover om de benodigde extra informatie hieronder nog te zetten, of ik maak net een soort functie als het hamburger menu, waarbij ik degene die de pagina bekijkt de keuze geef extra informatie te krijgen door middel van het klikken op een knop.
+
+Op groot scherm ziet dit er zo uit:
+
+<img src="https://github.com/koeenm/server-side-rendering-server-side-website/assets/144009715/3fa72d00-1803-4173-9e92-a383a001cd77" width="800">
+
+Ik wilde de tekst niet te lang naast elkaar staan, omdat het dan wel een hele opgave word om dit te moeten gaan lezen.
+
+### Contact
+
+Dan heb je een heel kleine sectie waarin je de contact gegevens van deze initiatief kan vinden:
+
+<img src="https://github.com/koeenm/server-side-rendering-server-side-website/assets/144009715/0a7747b6-a8f0-4a70-872b-3c6a0a35017a">
+
+Dit is op zowel groot als klein scherm hetzelfde.
+
+### Gerelateerde intiatieven
+
+Na het contact stukje is er een deel waarin je gerelateerde initiatieven kan vinden. Deze staan hier zodat je word aangespoord verder door te klikken, om ook meer over deze initiatieven te weten te komen.
+
+Ik heb er voor gekozen een caroussel te maken waarbij je opzij kan slepen of swipen of scrollen, om zo nog meer initiatieven te kunnen zien.
+
+<img src="https://github.com/koeenm/server-side-rendering-server-side-website/assets/144009715/63581eab-92ee-4998-be5a-dd7c0eaedc67">
+
+Dit is heel makkelijk te maken aangezien je alleen de overflow op de x-as hoeft te veranderen:
+
+``` css
+        overflow-x: scroll;
+```
+ 
+
+
+
+
+
