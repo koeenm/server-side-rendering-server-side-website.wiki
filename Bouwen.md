@@ -125,6 +125,11 @@ Dit is heel makkelijk te maken aangezien je alleen de overflow op de x-as hoeft 
 ``` css
         overflow-x: scroll;
 ```
+
+Het enige verschil met groot scherm is dat de foto's daarop niet meer vierkant zijn. Aangezien je op een groot scherm je horizontaal meer ruimte heb, heb ik ze rechthoekig gemaakt:
+
+<img src="https://github.com/koeenm/server-side-rendering-server-side-website/assets/144009715/5d7c9212-c3c4-4f3b-a8c2-10b4fb52d552" width="800">
+
  
 
 
