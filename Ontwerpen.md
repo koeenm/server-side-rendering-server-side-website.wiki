@@ -1,6 +1,6 @@
 # Ontwerpen
 
-Tijdens het moment dat Myrna en Sophie bij ons op school waren, hebben we met Cyd en de leerlingen uit mijn groepje naast een sidemap ook een wireflow gemaakt. Ik denk dat dit een hele goede en overzichtelijke pagina is op deze manier, dus ga ik deze proberen na te bouwen.
+Tijdens het moment dat Myrna en Sophie bij ons op school waren, hebben we met Cyd en de leerlingen uit mijn groepje naast een sitemap ook een wireflow gemaakt. Ik denk dat dit een hele goede en overzichtelijke pagina is op deze manier, dus ga ik deze proberen na te bouwen.
 
 <img height="700" alt="wireflow de hallen sprint 8 detailpagina" src="https://github.com/koeenm/server-side-rendering-server-side-website/assets/144009715/2df9769b-6dd8-44dd-a18b-6f4171ce76b2">
 
