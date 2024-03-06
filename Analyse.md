@@ -3,7 +3,7 @@
 
 In sprint 8 ga ik weer samen werken met de Hallen. De opdracht is in principe hetzelfde maar nu gaan we de data voor de initiatieven uit een database ophalen. 
 
-Myrna, van de Hallen kwam samen met haar nieuwe collega Sophie. Zij is verantwoordelijk voor het marketen van de Hallen. We kregen van hun te horen wat de opdracht was en daarna gingen we met Cyd een side map en wireflow maken:
+Myrna, van de Hallen kwam samen met haar nieuwe collega Sophie. Zij is verantwoordelijk voor het marketen van de Hallen. We kregen van hun te horen wat de opdracht was en daarna gingen we met Cyd een site map en wireflow maken:
 
 <img width="700" alt="side map en wireflow de hallen sprint 8" src="https://github.com/koeenm/server-side-rendering-server-side-website/assets/144009715/f96d68a2-87d3-43b5-b766-a535f62b7a65">
 
