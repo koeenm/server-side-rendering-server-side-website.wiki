@@ -130,11 +130,9 @@ Het enige verschil met groot scherm is dat de foto's daarop niet meer vierkant z
 
 <img src="https://github.com/koeenm/server-side-rendering-server-side-website/assets/144009715/5d7c9212-c3c4-4f3b-a8c2-10b4fb52d552" width="800">
 
+## Database koppelen
 
-
-
- 
-
+Met Directus ondersteunen we onze website. Hiermee kunnen we informatie en data ophalen uit de database.
 
 
 
