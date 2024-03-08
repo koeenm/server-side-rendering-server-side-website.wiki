@@ -11,3 +11,4 @@ De bedoeling van de website is mensen diensten laten aanvragen en zelf diensten 
 
 Ik begin met het analyseren hoe ik een node.js, express en ejs bestand kan opzetten.
 
+<img src="https://github.com/koeenm/server-side-rendering-server-side-website/assets/144009715/83da4883-621e-4137-9642-c14d0ab9325e">
