@@ -6,6 +6,10 @@ Tijdens het moment dat Myrna en Sophie bij ons op school waren, hebben we met Cy
 
 Maar naast een duidelijke pagina wil ik ook nog een mooie pagina hebben. Ik heb een beetje rondgekeken op websites van wat designer kleding merken en uiteindelijk is mijn oog op de [Hermès](https://www.hermes.com/nl/en/) website gevallen. 
 
+Site map:
+
+<img src="https://github.com/koeenm/server-side-rendering-server-side-website/assets/144009715/83da4883-621e-4137-9642-c14d0ab9325e">
+
 Het ging hierbij vooral om de kleuren en de lettertypes: 
 
 <img src="https://github.com/koeenm/server-side-rendering-server-side-website/assets/144009715/63903200-bcb5-4a10-9b06-50ecbb05215e">
