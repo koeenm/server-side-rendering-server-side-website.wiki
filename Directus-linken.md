@@ -1,6 +1,6 @@
 ## Database koppelen
 
-Met Directus ondersteunen we onze website, hiermee kan je informatie en data ophalen uit de database
+Met Directus ondersteun je de website, hiermee kan je informatie en data ophalen uit de database
 
 ### Server.js
 
