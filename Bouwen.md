@@ -145,9 +145,9 @@ Om deze informatie te gebruiken moet je deze data fetchen uit de database:
 import fetchJson from './helpers/fetch-json.js'
 ```
 
-Als eerste importeer je de fetchJson functie uit de ./helpers map, deze zorgt ervoor dat je data kan fetchen.
+Als eerste importeer je de fetchJson functie uit de ./helpers map, deze zorgt ervoor dat je data kan fetchen
 
-Hierna kan je een eerste routes gaan schrijven om pagina's te gaan linken.
+Hierna kan je routes gaan schrijven om pagina's te gaan linken:
 
 ``` js
 // GET routes
