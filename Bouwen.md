@@ -268,7 +268,7 @@ Ik heb in de `<li>` die ik voor mijn forEach heb gebruikt een `<a>` gezet, zodat
                 <a href="/detail/<%=vraag.id%>">
 ```
 
-Eerst schrijf je /detail, wat refereerd naar de detail pagina, en daarna schrijf ik `<%=vraag.id%> wat er voor zorgt dat je het specifieke id ophaalt van het kaartje waar je op hebt geklikt.
+Eerst schrijf je /detail, wat refereert naar de detail pagina, en daarna schrijf ik `<%=vraag.id%> wat er voor zorgt dat je het specifieke id ophaalt van het kaartje waar je op hebt geklikt.
 
 
 
