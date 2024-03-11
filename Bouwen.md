@@ -132,7 +132,49 @@ Het enige verschil met groot scherm is dat de foto's daarop niet meer vierkant z
 
 ## Database koppelen
 
-Met Directus ondersteunen we onze website. Hiermee kunnen we informatie en data ophalen uit de database.
+Met Directus ondersteunen we onze website, hiermee kan je informatie en data ophalen uit de database. 
+
+Om deze informatie te gebruiken moet je deze data fetchen uit de database: 
+
+``` js
+// Importeer de zelfgemaakte functie fetchJson uit de ./helpers map
+import fetchJson from './helpers/fetch-json.js'
+```
+
+Als eerste importeer je de fetchJson functie uit de ./helpers map, deze zorgt ervoor dat je data kan fetchen.
+
+Hierna kan je een eerste routes gaan schrijven om pagina's te gaan linken.
+
+``` js
+// GET routes
+app.get('/', function(request, response) {
+    response.render('index')
+})
+
+app.get('/detail/:id', function(request, response) {
+  fetchJson('https://fdnd-agency.directus.app/items/dh_services?filter={"id": '+ request.params.id +'}').then((initiatiefDetail) => {
+    response.render('detail', {
+      initiatief: initiatiefDetail.data[0]
+    })
+  })
+})
+```
+
+Een `GET` route betekend dat je informatie `ophaalt`. Daarna schrijf je na `app.get('/',` de /. In dit geval linkt deze naar de homepagina, en in het geval bij `app.get('/detail',` linkt deze naar een detail pagina.
+
+``` js
+app.get('/',
+```
+
+Daarna schrijf je de functie:
+
+``` js 
+app.get('/', function(request, response) {
+```
+
+Hier vraag je een request aan, wat betekend dat je informatie aanvraagd, dus ophaald. En dat je hier ook reactie op krijgt, dus dat de informatie moet worden ingeladen (`response`)
+
+
 
 
 
