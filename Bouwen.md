@@ -262,7 +262,7 @@ Ik wil dat ik alle initiatieven ophaal die in de database staan, dus gebruik ik 
 
 ### Doorlinken naar detailpagina
 
-Ik heb in de <li> die ik voor mijn forEach heb gebruikt een <a> gezet, zodat je wanneer je op het kaartje klikt je word doorgestuurd naar de detailpagina.
+Ik heb in de `<li>` die ik voor mijn forEach heb gebruikt een `<a>` gezet, zodat je wanneer je op het kaartje klikt je word doorgestuurd naar de detailpagina.
 
 ``` html
                 <a href="/detail/<%=vraag.id%>">
