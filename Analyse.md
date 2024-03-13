@@ -12,3 +12,32 @@ De bedoeling van de website is mensen diensten laten aanvragen en zelf diensten 
 Ik begin met het analyseren hoe ik een node.js, express en ejs bestand kan opzetten.
 
 <img src="https://github.com/koeenm/server-side-rendering-server-side-website/assets/144009715/83da4883-621e-4137-9642-c14d0ab9325e">
+
+Belangrijk uitgangspunt: Hoe brengen we vraag en aanbod bij elkaar voor in de buurt?
+
+Vragen voor de opdrachtgever
+
+**Hebben jullie een database?**
+
+Combiwel in Amsterdam West heeft een lijst met 200 initiatieven. Deze zijn gefilterd tot ongeveer 10. Deze lijst krijgen wij toegestuurd.
+
+**Wat wil je bereiken met de website?**
+
+Om vraag en aanbod uit Amsterdam West van bepaalde activiteiten dichterbij elkaar te brengen.
+
+**Wat is het doel van de website?**
+
+Een buurtplatform te creëeren voor bepaalde diensten.
+
+**Wie is de doelgroep?**
+
+Alle leeftijden, voornamelijk uit de buurt Amsterdam West (Demografie Amsterdam West, omgeving Kinkerbuurt).
+
+**Wat is de huisstijl?**
+
+Hoeft niet perse aan de huisstijl te houden, liever eigen creativiteit inbrengen.
+
+**Eerst volgende stand-up?**
+
+Donderdag 14 maart 10:00 bij De Hallen.
+
