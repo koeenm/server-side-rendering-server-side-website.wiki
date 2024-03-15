@@ -9,7 +9,7 @@ Myrna, van de Hallen kwam samen met haar nieuwe collega Sophie. Zij is verantwoo
 
 De bedoeling van de website is mensen diensten laten aanvragen en zelf diensten aanbieden. Het is gericht op omwonenden in Amsterdam West, wat qua leeftijd overal naar kan varieren. Dus moet de website zo makkelijk als mogelijk te gebruiken zijn.
 
-Ik begin met het analyseren hoe ik een node.js, express en ejs bestand kan opzetten.
+Ik begin met het analyseren hoe ik een node.js, express en ejs bestand kan opzetten. Dit is relatief nieuw en voor deze sprint ligt mijn focus op het neerzetten van de juiste data op de juiste plek, en misschien al kunnen filteren op vraag en aanbod.
 
 <img src="https://github.com/koeenm/server-side-rendering-server-side-website/assets/144009715/83da4883-621e-4137-9642-c14d0ab9325e">
 
